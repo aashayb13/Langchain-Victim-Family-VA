@@ -2,7 +2,8 @@
   "permissions": {
     "allow": [
       "Bash(git init:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nInitial commit: Victim and Family Virtual Assistant\n\nComplete LangChain + LangGraph implementation including:\n- 8-node conversation flow with safety guardrails\n- Multi-language support \\(EN, ES, VI\\)\n- RAG over approved content with citations\n- Crisis detection and escalation\n- Reading level validation\n- Complete documentation and sample data\n\n🤖 Generated with [Claude Code]\\(https://claude.com/claude-code\\)\n\nCo-Authored-By: Claude Sonnet 4.5 <noreply@anthropic.com>\nEOF\n\\)\")"
     ]
   }
 }
