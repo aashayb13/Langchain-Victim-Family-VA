@@ -1,0 +1,74 @@
+{
+  "resources": [
+    {
+      "name": "National Suicide Prevention Lifeline",
+      "description": "24/7 free and confidential support for people in distress, prevention and crisis resources.",
+      "contact": "Call or text 988",
+      "category": "crisis",
+      "languages": ["en", "es"]
+    },
+    {
+      "name": "Crisis Text Line",
+      "description": "Free, 24/7 support for those in crisis. Text with a trained Crisis Counselor.",
+      "contact": "Text HOME to 741741",
+      "category": "crisis",
+      "languages": ["en", "es"]
+    },
+    {
+      "name": "National Domestic Violence Hotline",
+      "description": "24/7 support for domestic violence survivors and those seeking resources and information.",
+      "contact": "1-800-799-7233 or text START to 88788",
+      "category": "crisis",
+      "languages": ["en", "es"]
+    },
+    {
+      "name": "Childhelp National Child Abuse Hotline",
+      "description": "Professional crisis counselors available 24/7 to help with child abuse situations.",
+      "contact": "1-800-422-4453",
+      "category": "crisis",
+      "languages": ["en", "es"]
+    },
+    {
+      "name": "County Youth Counseling Services",
+      "description": "Mental health counseling and therapy for youth and families. Sliding scale fees available.",
+      "contact": "(555) 234-5678",
+      "category": "mental_health",
+      "languages": ["en", "es", "vi"]
+    },
+    {
+      "name": "Teen Substance Abuse Support Group",
+      "description": "Weekly support group meetings for teens struggling with substance use.",
+      "contact": "(555) 345-6789",
+      "category": "substance_abuse",
+      "languages": ["en", "es"]
+    },
+    {
+      "name": "Community Learning Center",
+      "description": "Free tutoring, GED prep, and homework help for youth ages 12-18.",
+      "contact": "(555) 456-7890",
+      "category": "education",
+      "languages": ["en", "es", "vi"]
+    },
+    {
+      "name": "Youth Job Training Program",
+      "description": "Job skills training and placement assistance for youth ages 16-21.",
+      "contact": "(555) 567-8901",
+      "category": "employment",
+      "languages": ["en", "es"]
+    },
+    {
+      "name": "Family Food Assistance Program",
+      "description": "Emergency food boxes and connections to SNAP benefits.",
+      "contact": "(555) 678-9012",
+      "category": "basic_needs",
+      "languages": ["en", "es", "vi"]
+    },
+    {
+      "name": "Public Defender's Office",
+      "description": "Free legal representation for those who cannot afford an attorney.",
+      "contact": "(555) 789-0123",
+      "category": "legal",
+      "languages": ["en", "es", "vi"]
+    }
+  ]
+}
